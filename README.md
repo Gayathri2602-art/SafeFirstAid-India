@@ -19,7 +19,7 @@ library_name: peft
 
 # SafeFirstAid-India 🩹
 
-**A Telugu–English first-aid triage model that busts local myths and always knows when to send you to a doctor.**
+**A first-aid triage model for India that busts local myths and always knows when to send you to a doctor, with a Telugu-localized dataset and Telugu/Tenglish test questions.**
 
 Built for the **Adaptive Intelligence Challenge by Adaption** using Adaptive Data, AutoScientist and Visualize.
 
