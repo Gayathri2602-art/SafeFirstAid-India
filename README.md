@@ -154,9 +154,9 @@ print(tok.decode(out[0][ids.shape[-1]:], skip_special_tokens=True))
 - Build a simple offline mobile app on top of the open model for rural areas with poor internet.
 
 ## Links
-🤗 Hugging Face: https://huggingface.co/VRGayathri/SafeFirstAid-India
-📊 Kaggle: https://www.kaggle.com/models/gayathri0208/safefirstaid-india
-💻 GitHub: https://github.com/Gayathri2602-art/SafeFirstAid-India
+- 🤗 Hugging Face: https://huggingface.co/VRGayathri/SafeFirstAid-India
+- 📊 Kaggle: https://www.kaggle.com/models/gayathri0208/safefirstaid-india
+- 💻 GitHub: https://github.com/Gayathri2602-art/SafeFirstAid-India
 
 ## Author
 Gayathri V R · Adaptive Intelligence Challenge 2026
